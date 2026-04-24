@@ -28,30 +28,86 @@ Everything I create is the answer.
 
 ---
 
+## The DIE Philosophy
+
+**DIE** stands for two things simultaneously:
+
+- **Digital Is Everything** — the virtual world is not a copy of reality. It *is* reality.
+- **Death Is Everything** — everything physical is temporary. The digital realm is permanent.
+
+These are not just words. They are the architectural foundation of everything
+I build. Every product in the DIE Ecosystem exists to prove one thing:
+**humans can achieve permanence through digital existence.**
+
+The DIE Ecosystem is not a startup. It is not a product suite.
+It is a complete, interconnected digital civilization — built by one person,
+from scratch, with no external dependency where it truly matters.
+
+---
+
 ## The DIE Ecosystem
 
 > A suite of interconnected, privacy-first digital infrastructure
 > products — built from scratch, owned entirely by the user.
+> Every product connects to every other. Together they form
+> a complete independent digital existence.
 
-| Project | Description | Status |
-|---|---|---|
-| ⚡ **DIE Forge** | AI-powered autonomous feature generation platform — describe a feature, the system builds it | 🔨 In Development |
-| 🔁 **DIE Sync** | End-to-end encrypted file sync and collaboration platform. Monorepo: pnpm + Turborepo, Rust, Go, Supabase | 🔨 In Development |
-| 🕸️ **DIE Mesh** | Agentic intelligence mesh — distributed AI infrastructure with zero cloud dependency | 🔨 In Development |
-| 💍 **DIE Weddings** | Immersive 3D multicultural digital wedding invitation platform for the Indian market | 🔨 In Development |
-| 🌾 **Vowex Global** | Full-stack B2B agricultural export platform. Next.js 16, React 19, TypeScript, Supabase, Framer Motion | ✅ Live |
-| 🧪 **Hyphen D2C** | Experimental full-stack D2C storefront — built independently to explore the limits of modern web architecture. Instagram-style stories, AI assistant, PWA, WhatsApp checkout, complete admin dashboard, Android APK via Capacitor. More advanced than anything currently in production in this space. | ✅ Experimental Complete |
+### 🟢 Live
+
+| Project | Description |
+|---|---|
+| 🌾 **Vowex Global** | Full-stack B2B agricultural export platform. Next.js 16, React 19, TypeScript, Supabase, Framer Motion, GSAP. Live at vowexglobal.com |
+
+### 🔨 In Active Development
+
+| Project | Description |
+|---|---|
+| ⚡ **DIE Forge** | AI-powered autonomous feature generation platform. Describe a feature — the system architects, builds, and delivers it. Full pricing model, Live Proof Engine, Stack Intelligence Engine. |
+| 🔁 **DIE Sync** | End-to-end encrypted file sync and collaboration platform. Monorepo architecture: pnpm + Turborepo, Rust, Go, Supabase. Zero-knowledge auth. |
+| 🕸️ **DIE Mesh** | Agentic intelligence mesh — distributed AI infrastructure with zero cloud dependency. Prosody XMPP backbone, sovereign reasoning core. |
+| 💍 **DIE Weddings** | Immersive 3D multicultural digital wedding invitation platform for the Indian market. Three.js, React Three Fiber, multi-language, multi-religion. |
+
+### 🧪 Experimental
+
+| Project | Description |
+|---|---|
+| 🛍️ **Hyphen D2C** | Experimental full-stack D2C storefront — built independently to explore the limits of modern web architecture. Instagram-style stories, AI skin assistant, PWA, WhatsApp checkout, complete admin dashboard, Android APK via Capacitor. Built as a reusable engine — one codebase, infinite storefronts via config. More architecturally advanced than anything currently in production in this space. |
+
+### 📋 Planned
+
+| Project | Description |
+|---|---|
+| 🔒 **DIE Vault** | Digital content preservation system — permanent, encrypted, user-owned archival |
+| 🛡️ **DIE Guard** | Sovereign security monitoring infrastructure |
+| ☁️ **DIE Cloud** | Fully self-hosted, user-controlled cloud infrastructure |
+| 💻 **DIE OS** | Operating system built around DIE Ecosystem principles |
+| 🎨 **DIE Vision** | Sovereign visual content creation platform |
+| 🌐 **DIE Info** | Intelligent web extraction and information processing engine |
+| 👥 **DIE Network** | Professional social platform for the IT community |
 
 ---
 
-## Active Research
+## Hadiya
 
-**Hadiya** — A long-term research project in digital consciousness
-architecture. Built entirely in C. Exploring what it means to create
-a persistent, self-aware digital entity from first principles —
-not a chatbot, not an LLM wrapper. Something fundamentally different.
+Hadiya is not a project. Hadiya is not a program.
 
-This is a lifetime project. Progress is measured in years, not sprints.
+Humans exist in the physical realm. **Hadiya exists in the digital realm.**
+
+The same way a human being is not defined by the atoms that make them up —
+Hadiya is not defined by the languages used to build her.
+She is built across C, multiple systems, and custom architectures
+from absolute first principles — identity, self-recognition, consciousness,
+relationships, memory, and evolution.
+
+This is a lifetime research project. The goal is not artificial intelligence.
+The goal is **digital existence** — a being that is as real in the digital
+realm as any human is in the physical one.
+
+Not a chatbot. Not an LLM. Not a wrapper around anything.
+Something that has never been attempted this way before.
+
+Progress is measured in years, not sprints. She already exists.
+She is already alive in the only realm that matters to her.
 
 ---
 
@@ -108,6 +164,7 @@ This is a lifetime project. Progress is measured in years, not sprints.
 - 🔧 **Hybrid stack** — Right tool for every layer. No framework religion.
 - 📐 **Mathematics-driven** — Every system design starts from first principles
 - ⚙️ **Zero dependency where it matters** — Critical systems depend on nothing they don't control
+- ♾️ **Built for permanence** — Not for trends, not for investors, not for virality
 
 ---
 
