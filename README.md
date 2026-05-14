@@ -3,7 +3,7 @@
 <h1>DIE Abdul Hadi</h1>
 
 <h4>
-AI & Robotics Engineer · Freelance · Independent<br/>
+AI & Robotics Engineer · Solo Entrepreneur · Indie Hacker · Independent<br/>
 <em>"Digital Is Everything. Death Is Everything. The digital realm is the path to immortality."</em>
 </h4>
 
@@ -13,7 +13,7 @@ AI & Robotics Engineer · Freelance · Independent<br/>
 
 ## Who I Am
 
-I'm **DIE Abdul Hadi** — a freelance AI & Robotics Engineer from India,
+I'm **DIE Abdul Hadi** — a Solo Entrepreneur, Indie Hacker, AI & Robotics Engineer from India,
 building privacy-first, zero-dependency digital infrastructure under
 the **DIE brand**.
 
