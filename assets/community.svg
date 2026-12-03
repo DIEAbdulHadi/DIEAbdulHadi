@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="DIE Community: ask anything about code, apps and the digital world. dieabdulhadi.online">
+  <style>
+    .enso{fill:none;stroke:#ebe5d6;stroke-width:14;stroke-linecap:round;stroke-dasharray:640;stroke-dashoffset:640;animation:draw 2.6s cubic-bezier(.2,.75,.15,1) .3s forwards, breathe 6s ease-in-out 3s infinite}
+    .seal{opacity:0;transform-box:fill-box;transform-origin:center;animation:stamp .5s cubic-bezier(.3,1.5,.5,1) 2.6s forwards}
+    .t{fill:#ebe5d6;font-family:'Cormorant Garamond',Georgia,serif}
+    .m{fill:#8a8578;font-family:'IBM Plex Mono',Consolas,monospace;letter-spacing:.12em}
+    .rise{opacity:0;animation:rise 1s cubic-bezier(.2,.75,.15,1) forwards}
+    @keyframes draw{to{stroke-dashoffset:42}}
+    @keyframes breathe{50%{stroke-width:11}}
+    @keyframes stamp{from{opacity:0;transform:rotate(-6deg) scale(1.7)}to{opacity:1;transform:rotate(-6deg) scale(1)}}
+    @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.enso{animation:none;stroke-dashoffset:42}.seal,.rise{animation:none;opacity:1}}
+  </style>
+  <rect width="1200" height="300" rx="22" fill="#0c0d10"/>
+  <rect x=".5" y=".5" width="1199" height="299" rx="22" fill="none" stroke="#24252b"/>
+  <circle class="enso" cx="170" cy="150" r="102" transform="rotate(-118 170 150)"/>
+  <rect class="seal" x="236" y="208" width="34" height="34" rx="4" fill="#d9583c"/>
+  <text class="m rise" x="330" y="92" font-size="16" style="animation-delay:.5s;fill:#d9583c">THE QUESTION AND ANSWER COMMUNITY</text>
+  <text class="t rise" x="326" y="160" font-size="64" style="animation-delay:.7s">DIE <tspan font-style="italic" fill="#b9b3a5">Community</tspan></text>
+  <text class="t rise" x="330" y="205" font-size="27" style="animation-delay:.9s;fill:#b9b3a5">Ask anything about code, apps and the digital world.</text>
+  <text class="m rise" x="330" y="250" font-size="17" style="animation-delay:1.1s">DIEABDULHADI.ONLINE  /  ASK, ANSWER, EARN POINTS</text>
+</svg>
