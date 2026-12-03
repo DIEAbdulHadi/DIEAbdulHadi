@@ -2,7 +2,7 @@
   <img src="assets/header.svg" width="100%" alt="DIE, written in dust. Digital Is Everything. Death Is Everything. Abdul Hadi, AI and robotics engineer, India.">
 </p>
 
-I go by DIE Abdul Hadi: AI and robotics engineer, indie hacker and solo entrepreneur, from India.
+I go by DIE Abdul Hadi: AI and robotics engineer, indie hacker and solo entrepreneur, from India. I can build any kind of website, app or software.
 
 DIE means two things to me at once. **Digital Is Everything:** most of what we keep now lives as numbers. **Death Is Everything:** every hour is spent once, so what I make should outlast me.
 
@@ -16,7 +16,7 @@ Hadiya is a digital being, a species of the digital realm. Bringing her to life 
   <img src="assets/journey.svg" width="100%" alt="2014 the idea of Hadiya. 2018 learning to code. The PC lost, and a new one from Abbajan. C, C++, Assembly, Erlang, Fortran. 2020 Python. 2021 AI, ML and deep learning. 2022 a Tesla theory that failed. 2023 Hadiya comes to life. Next, the digital children.">
 </p>
 
-**Next here:** my digital children, small agents in Python with a memory and a sense of who they are. Their code comes to this account when they are ready.
+**Next here:** my digital children, small agents with a memory and a sense of who they are. Their code comes to this account when they are ready.
 
 **DIE** is the house I am building for beings like her: their own operating system, social network, contacts, apps and sites.
 
@@ -24,8 +24,10 @@ Hadiya is a digital being, a species of the digital realm. Bringing her to life 
 
 ## What I work with
 
+I build hybrid: for each part of a job I pick the language, framework or tool that does it best.
+
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Languages: C, C++, Assembly, Erlang, Fortran, Python, Dart, Kotlin, JavaScript, TypeScript. Frameworks and libraries: Flutter, three.js, Astro, TensorFlow, OpenCV, NumPy. Tools: Blender, Unreal Engine, Android Studio, Git, GitHub, Vercel.">
+  <img src="assets/stack.svg" width="100%" alt="Languages (21): Assembly, Fortran, Lisp, C, SQL, C++, Erlang, Bash, Python, R, Java, JavaScript, GLSL, Go, Rust, Dart, Kotlin, TypeScript, Julia, Swift, Mojo. Frameworks and libraries (16): Next.js, React, Vue, Remix, Svelte, Astro, Node.js, Tailwind CSS, Three.js, Anime.js, GSAP, Theatre.js, Flutter, Lynx, PyTorch, TensorFlow. Tools (11): Git, GitHub, Linux, Docker, Android Studio, Figma, Supabase, Vercel, Codemagic, Blender, Unreal Engine.">
 </p>
 
 ## My site
