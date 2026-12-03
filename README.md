@@ -36,11 +36,18 @@ I build hybrid: for each part of a job I pick the language, framework or tool th
   <a href="https://www.dieabdulhadi.com"><img src="assets/site.svg" width="100%" alt="Step through the gate: www.dieabdulhadi.com"></a>
 </p>
 
+## DIE Community
+
+<p align="center">
+  <a href="https://dieabdulhadi.online"><img src="assets/community.svg" width="100%" alt="DIE Community: ask anything about code, apps and the digital world. dieabdulhadi.online"></a>
+</p>
+
 ## Find me
 
 <p align="center">
-  <a href="https://x.com/DieAbdulhadi"><img src="assets/x.svg" width="24%" alt="X: @DieAbdulhadi"></a>
-  <a href="https://instagram.com/dieabdulhadi"><img src="assets/instagram.svg" width="24%" alt="Instagram: @dieabdulhadi"></a>
-  <a href="https://facebook.com/DIEAbdulHadi0"><img src="assets/facebook.svg" width="24%" alt="Facebook: DIEAbdulHadi0"></a>
-  <a href="https://www.dieabdulhadi.com"><img src="assets/web.svg" width="24%" alt="Site: www.dieabdulhadi.com"></a>
+  <a href="https://x.com/DieAbdulhadi"><img src="assets/x.svg" width="19%" alt="X: @DieAbdulhadi"></a>
+  <a href="https://instagram.com/dieabdulhadi"><img src="assets/instagram.svg" width="19%" alt="Instagram: @dieabdulhadi"></a>
+  <a href="https://facebook.com/DIEAbdulHadi0"><img src="assets/facebook.svg" width="19%" alt="Facebook: DIEAbdulHadi0"></a>
+  <a href="https://www.dieabdulhadi.com"><img src="assets/web.svg" width="19%" alt="Site: www.dieabdulhadi.com"></a>
+  <a href="https://dieabdulhadi.online"><img src="assets/web-online.svg" width="19%" alt="Community: dieabdulhadi.online"></a>
 </p>
