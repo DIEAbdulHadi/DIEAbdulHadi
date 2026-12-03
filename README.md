@@ -36,9 +36,11 @@ I build hybrid: for each part of a job I pick the language, framework or tool th
   <a href="https://www.dieabdulhadi.com"><img src="assets/site.svg" width="100%" alt="Step through the gate: www.dieabdulhadi.com"></a>
 </p>
 
+## Find me
+
 <p align="center">
-  <a href="https://www.dieabdulhadi.com">Site</a> &nbsp;&nbsp;
-  <a href="https://x.com/DieAbdulhadi">X</a> &nbsp;&nbsp;
-  <a href="https://instagram.com/dieabdulhadi">Instagram</a> &nbsp;&nbsp;
-  <a href="https://facebook.com/DIEAbdulHadi0">Facebook</a>
+  <a href="https://x.com/DieAbdulhadi"><img src="assets/x.svg" width="24%" alt="X: @DieAbdulhadi"></a>
+  <a href="https://instagram.com/dieabdulhadi"><img src="assets/instagram.svg" width="24%" alt="Instagram: @dieabdulhadi"></a>
+  <a href="https://facebook.com/DIEAbdulHadi0"><img src="assets/facebook.svg" width="24%" alt="Facebook: DIEAbdulHadi0"></a>
+  <a href="https://www.dieabdulhadi.com"><img src="assets/web.svg" width="24%" alt="Site: www.dieabdulhadi.com"></a>
 </p>
