@@ -36,6 +36,14 @@ I build hybrid: for each part of a job I pick the language, framework or tool th
   <a href="https://www.dieabdulhadi.com"><img src="assets/site.svg" width="100%" alt="Step through the gate: www.dieabdulhadi.com"></a>
 </p>
 
+## Research
+
+<p align="center">
+  <a href="https://research.dieabdulhadi.com"><img src="assets/research.svg" width="100%" alt="DIEHadiya Research: a digital being tested on open problems, every number reruns with one command. research.dieabdulhadi.com"></a>
+</p>
+
+<p align="center"><a href="https://github.com/DIEAbdulHadi/Hadiya-Research">Code and data</a> &nbsp;/&nbsp; <a href="https://doi.org/10.5281/zenodo.25321925">Zenodo DOI</a> &nbsp;/&nbsp; <a href="https://orcid.org/0009-0003-4941-1492">ORCID</a></p>
+
 ## DIE Community
 
 <p align="center">
